@@ -1,6 +1,5 @@
 
 import static org.hamcrest.Matchers.equalTo;
-
 import org.testng.annotations.Test;
 
 import static io.restassured.RestAssured.given;
@@ -78,7 +77,7 @@ String token =given()
     .post(tokenUrl)
 .then()
     .extract().jsonPath().getString("access_token");
-}
+
 
 given()
     .auth().oauth2(token)
@@ -87,6 +86,7 @@ given()
 .then()
     .statusCode(200)
     .log().body();
+}
 
 
     public static void main(String[] args) {
