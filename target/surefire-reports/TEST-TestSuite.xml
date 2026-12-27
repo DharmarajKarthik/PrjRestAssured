@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.1" name="TestSuite" time="5.312" tests="5" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="27"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\DharmarajG\.copilot\chats\1dfe7866-aa5e-4b40-b6c0-aa3489a279e9\PrjRestAssured\target\test-classes;C:\Users\DharmarajG\.copilot\chats\1dfe7866-aa5e-4b40-b6c0-aa3489a279e9\PrjRestAssured\target\classes;C:\Users\DharmarajG\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\DharmarajG\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\DharmarajG\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\DharmarajG\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\DharmarajG\.m2\repository\io\rest-assured\rest-assured\7.0.1\rest-assured-7.0.1.jar;C:\Users\DharmarajG\.m2\repository\io\rest-assured\http-client-jdk\7.0.1\http-client-jdk-7.0.1.jar;C:\Users\DharmarajG\.m2\repository\org\hamcrest\hamcrest\3.0\hamcrest-3.0.jar;C:\Users\DharmarajG\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\DharmarajG\.m2\repository\io\rest-assured\rest-assured-common\7.0.1\rest-assured-common-7.0.1.jar;C:\Users\DharmarajG\.m2\repository\io\rest-assured\json-path-gpath\7.0.1\json-path-gpath-7.0.1.jar;C:\Users\DharmarajG\.m2\repository\org\apache\groovy\groovy-json\5.1.3\groovy-json-5.1.3.jar;C:\Users\DharmarajG\.m2\repository\org\apache\groovy\groovy\5.1.3\groovy-5.1.3.jar;C:\Users\DharmarajG\.m2\repository\io\rest-assured\xml-path-gpath\7.0.1\xml-path-gpath-7.0.1.jar;C:\Users\DharmarajG\.m2\repository\org\apache\groovy\groovy-xml\5.1.3\groovy-xml-5.1.3.jar;C:\Users\DharmarajG\.m2\repository\org\apache\commons\commons-lang3\3.21.0\commons-lang3-3.21.0.jar;C:\Users\DharmarajG\.m2\repository\io\rest-assured\json-path-jayway\7.0.1\json-path-jayway-7.0.1.jar;C:\Users\DharmarajG\.m2\repository\com\jayway\jsonpath\json-path\3.0.0\json-path-3.0.0.jar;C:\Users\DharmarajG\.m2\repository\net\minidev\json-smart\2.6.0\json-smart-2.6.0.jar;C:\Users\DharmarajG\.m2\repository\net\minidev\accessors-smart\2.6.0\accessors-smart-2.6.0.jar;C:\Users\DharmarajG\.m2\repository\org\ow2\asm\asm\9.7.1\asm-9.7.1.jar;C:\Users\DharmarajG\.m2\repository\io\rest-assured\http-client-apache5\7.0.1\http-client-apache5-7.0.1.jar;C:\Users\DharmarajG\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.6.5\httpclient5-5.6.5.jar;C:\Users\DharmarajG\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.4.4\httpcore5-5.4.4.jar;C:\Users\DharmarajG\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.4.4\httpcore5-h2-5.4.4.jar;C:\Users\DharmarajG\.m2\repository\io\rest-assured\json-schema-validator\7.0.1\json-schema-validator-7.0.1.jar;C:\Users\DharmarajG\.m2\repository\com\networknt\json-schema-validator\3.0.9\json-schema-validator-3.0.9.jar;C:\Users\DharmarajG\.m2\repository\com\ethlo\time\itu\1.17.0\itu-1.17.0.jar;C:\Users\DharmarajG\.m2\repository\tools\jackson\core\jackson-databind\3.2.4\jackson-databind-3.2.4.jar;C:\Users\DharmarajG\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.22\jackson-annotations-2.22.jar;C:\Users\DharmarajG\.m2\repository\tools\jackson\core\jackson-core\3.2.4\jackson-core-3.2.4.jar;C:\Users\DharmarajG\.m2\repository\com\google\code\gson\gson\2.15.0\gson-2.15.0.jar;C:\Users\DharmarajG\.m2\repository\com\google\errorprone\error_prone_annotations\2.50.0\error_prone_annotations-2.50.0.jar;C:\Users\DharmarajG\.m2\repository\org\json\json\20261213\json-20261213.jar;C:\Users\DharmarajG\.m2\repository\com\github\scribejava\scribejava-apis\8.3.3\scribejava-apis-8.3.3.jar;C:\Users\DharmarajG\.m2\repository\com\github\scribejava\scribejava-core\8.3.3\scribejava-core-8.3.3.jar;C:\Users\DharmarajG\.m2\repository\com\github\scribejava\scribejava-java8\8.3.3\scribejava-java8-8.3.3.jar;C:\Users\DharmarajG\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.14.0\jackson-databind-2.14.0.jar;C:\Users\DharmarajG\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.14.0\jackson-core-2.14.0.jar;C:\Users\DharmarajG\.m2\repository\com\github\javafaker\javafaker\1.0.2\javafaker-1.0.2.jar;C:\Users\DharmarajG\.m2\repository\org\yaml\snakeyaml\1.23\snakeyaml-1.23-android.jar;C:\Users\DharmarajG\.m2\repository\com\github\mifmif\generex\1.0.2\generex-1.0.2.jar;C:\Users\DharmarajG\.m2\repository\dk\brics\automaton\automaton\1.11-8\automaton-1.11-8.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="27"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-27.0.1.1\bin"/>
+    <property name="sun.java.command" value="C:\Users\DharmarajG\AppData\Local\Temp\surefire5989854079443583182\surefirebooter-20261226004508487_3.jar C:\Users\DharmarajG\AppData\Local\Temp\surefire5989854079443583182 2026-12-26T00-45-06_380-jvmRun1 surefire-20261226004508487_1tmp surefire_0-20261226004508487_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\DharmarajG\.copilot\chats\1dfe7866-aa5e-4b40-b6c0-aa3489a279e9\PrjRestAssured\target\test-classes;C:\Users\DharmarajG\.copilot\chats\1dfe7866-aa5e-4b40-b6c0-aa3489a279e9\PrjRestAssured\target\classes;C:\Users\DharmarajG\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\DharmarajG\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\DharmarajG\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\DharmarajG\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\DharmarajG\.m2\repository\io\rest-assured\rest-assured\7.0.1\rest-assured-7.0.1.jar;C:\Users\DharmarajG\.m2\repository\io\rest-assured\http-client-jdk\7.0.1\http-client-jdk-7.0.1.jar;C:\Users\DharmarajG\.m2\repository\org\hamcrest\hamcrest\3.0\hamcrest-3.0.jar;C:\Users\DharmarajG\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\DharmarajG\.m2\repository\io\rest-assured\rest-assured-common\7.0.1\rest-assured-common-7.0.1.jar;C:\Users\DharmarajG\.m2\repository\io\rest-assured\json-path-gpath\7.0.1\json-path-gpath-7.0.1.jar;C:\Users\DharmarajG\.m2\repository\org\apache\groovy\groovy-json\5.1.3\groovy-json-5.1.3.jar;C:\Users\DharmarajG\.m2\repository\org\apache\groovy\groovy\5.1.3\groovy-5.1.3.jar;C:\Users\DharmarajG\.m2\repository\io\rest-assured\xml-path-gpath\7.0.1\xml-path-gpath-7.0.1.jar;C:\Users\DharmarajG\.m2\repository\org\apache\groovy\groovy-xml\5.1.3\groovy-xml-5.1.3.jar;C:\Users\DharmarajG\.m2\repository\org\apache\commons\commons-lang3\3.21.0\commons-lang3-3.21.0.jar;C:\Users\DharmarajG\.m2\repository\io\rest-assured\json-path-jayway\7.0.1\json-path-jayway-7.0.1.jar;C:\Users\DharmarajG\.m2\repository\com\jayway\jsonpath\json-path\3.0.0\json-path-3.0.0.jar;C:\Users\DharmarajG\.m2\repository\net\minidev\json-smart\2.6.0\json-smart-2.6.0.jar;C:\Users\DharmarajG\.m2\repository\net\minidev\accessors-smart\2.6.0\accessors-smart-2.6.0.jar;C:\Users\DharmarajG\.m2\repository\org\ow2\asm\asm\9.7.1\asm-9.7.1.jar;C:\Users\DharmarajG\.m2\repository\io\rest-assured\http-client-apache5\7.0.1\http-client-apache5-7.0.1.jar;C:\Users\DharmarajG\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.6.5\httpclient5-5.6.5.jar;C:\Users\DharmarajG\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.4.4\httpcore5-5.4.4.jar;C:\Users\DharmarajG\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.4.4\httpcore5-h2-5.4.4.jar;C:\Users\DharmarajG\.m2\repository\io\rest-assured\json-schema-validator\7.0.1\json-schema-validator-7.0.1.jar;C:\Users\DharmarajG\.m2\repository\com\networknt\json-schema-validator\3.0.9\json-schema-validator-3.0.9.jar;C:\Users\DharmarajG\.m2\repository\com\ethlo\time\itu\1.17.0\itu-1.17.0.jar;C:\Users\DharmarajG\.m2\repository\tools\jackson\core\jackson-databind\3.2.4\jackson-databind-3.2.4.jar;C:\Users\DharmarajG\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.22\jackson-annotations-2.22.jar;C:\Users\DharmarajG\.m2\repository\tools\jackson\core\jackson-core\3.2.4\jackson-core-3.2.4.jar;C:\Users\DharmarajG\.m2\repository\com\google\code\gson\gson\2.15.0\gson-2.15.0.jar;C:\Users\DharmarajG\.m2\repository\com\google\errorprone\error_prone_annotations\2.50.0\error_prone_annotations-2.50.0.jar;C:\Users\DharmarajG\.m2\repository\org\json\json\20261213\json-20261213.jar;C:\Users\DharmarajG\.m2\repository\com\github\scribejava\scribejava-apis\8.3.3\scribejava-apis-8.3.3.jar;C:\Users\DharmarajG\.m2\repository\com\github\scribejava\scribejava-core\8.3.3\scribejava-core-8.3.3.jar;C:\Users\DharmarajG\.m2\repository\com\github\scribejava\scribejava-java8\8.3.3\scribejava-java8-8.3.3.jar;C:\Users\DharmarajG\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.14.0\jackson-databind-2.14.0.jar;C:\Users\DharmarajG\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.14.0\jackson-core-2.14.0.jar;C:\Users\DharmarajG\.m2\repository\com\github\javafaker\javafaker\1.0.2\javafaker-1.0.2.jar;C:\Users\DharmarajG\.m2\repository\org\yaml\snakeyaml\1.23\snakeyaml-1.23-android.jar;C:\Users\DharmarajG\.m2\repository\com\github\mifmif\generex\1.0.2\generex-1.0.2.jar;C:\Users\DharmarajG\.m2\repository\dk\brics\automaton\automaton\1.11-8\automaton-1.11-8.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\DharmarajG"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-11-17"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-27.0.1.1"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\DharmarajG\.copilot\chats\1dfe7866-aa5e-4b40-b6c0-aa3489a279e9\PrjRestAssured"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\DharmarajG\AppData\Local\Temp\surefire5989854079443583182\surefirebooter-20261226004508487_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="27.0.1.1+4-22"/>
+    <property name="user.name" value="DharmarajG"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\DharmarajG\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\DHARMA~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="27.0.1.1"/>
+    <property name="user.dir" value="C:\Users\DharmarajG\.copilot\chats\1dfe7866-aa5e-4b40-b6c0-aa3489a279e9\PrjRestAssured"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-27.0.1.1\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Java\jdk-27.0.1.1\bin;C:\Users\DharmarajG\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\DharmarajG\AppData\Local\Programs\Python\Python312\;C:\Users\DharmarajG\AppData\Local\Programs\Python\Launcher\;C:\Users\DharmarajG\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.2\bin;C:\Users\DharmarajG\AppData\Local\Programs\IBM Bob\bin;C:\Users\DharmarajG\AppData\Local\Microsoft\WinGet\Packages\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\node-v24.20.0-win-x64;C:\Users\DharmarajG\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\DharmarajG\AppData\Local\GitHubCopilotCLI\;C:\Users\DharmarajG\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\DharmarajG\AppData\Roaming\npm;c:\Users\DharmarajG\AppData\Local\Programs\Microsoft VS Code\5333c1dd67\resources\app\node_modules.asar.unpacked\@vscode\ripgrep-universal\bin\win32-x64;c:\Users\DharmarajG\AppData\Local\Programs\Microsoft VS Code\5333c1dd67\resources\app\node_modules.asar.unpacked\@microsoft\copilot-sdk-win32-x64\ripgrep\bin\win32-x64;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="27.0.1.1+4-22"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="71.0"/>
+  </properties>
+  <testcase name="greetingReturnsHelloWorld" classname="com.example.prjrestassured.AppTest" time="0.017">
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="getUsers" classname="HTTPMethodsTest" time="2.735">
+    <system-out><![CDATA[ ---- Get Users ----
+HTTP/1.1 200 OK
+Date: Fri, 25 Dec 2026 19:15:11 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+access-control-allow-origin: *
+access-control-expose-headers: Retry-After,X-Request-ID,Link,X-Total-Count,RateLimit-Limit,RateLimit-Remaining,RateLimit-Reset,RateLimit-Policy,X-RateLimit-Limit,X-RateLimit-Remaining,X-RateLimit-Reset
+Cache-Control: public, max-age=30
+cdn-cache-control: no-store
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: cross-origin
+etag: W/"641-2MTokccWzJg113ZsDik6e858AA8"
+link: <https://reqres.in/openapi.json>; rel="service-desc", <https://reqres.in/docs>; rel="service-doc"
+link: <https://reqres.in/api/users?page=1>; rel="first", <https://reqres.in/api/users?page=1>; rel="prev", <https://reqres.in/api/users?page=2>; rel="last"
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+origin-agent-cluster: ?1
+ratelimit-limit: 20
+ratelimit-policy: 20;w=60
+ratelimit-remaining: 19
+ratelimit-reset: 60
+referrer-policy: strict-origin-when-cross-origin
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=WW8uJ9q4WUIIXEs4QJIOhsWNv%2FvDjsaqJCwUjs0X5jE%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1798226111"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=WW8uJ9q4WUIIXEs4QJIOhsWNv%2FvDjsaqJCwUjs0X5jE%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1798226111"
+Server: cloudflare
+strict-transport-security: max-age=31536000; includeSubDomains
+via: 2.0 heroku-router
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: DENY
+x-permitted-cross-domain-policies: none
+x-powered-by: ReqRes.in - Deploy backends in 30 seconds
+x-ratelimit-limit: 40
+x-ratelimit-remaining: 6
+x-ratelimit-reset: 1798243200
+x-reqres-docs: https://reqres.in
+x-reqres-limit-warning: approaching
+x-reqres-message: This API is powered by ReqRes. Deploy your own backend in 30 seconds!
+x-reqres-templates: https://app.reqres.in/templates
+x-reqres-tip: Add real user auth to your app with magic codes - reqres.in/docs
+x-reqres-upgrade: https://app.reqres.in/upgrade
+x-request-id: b98b3fc2-fcf0-6547-9355-ca925b95bfee
+x-robots-tag: noindex, nofollow
+x-total-count: 12
+x-upgrade-url: https://app.reqres.in/upgrade?source=approaching_limit
+x-xss-protection: 0
+cf-cache-status: BYPASS
+Content-Encoding: gzip
+CF-RAY: a6fa2c49dfad2476-MAA
+
+{
+    "page": 2,
+    "per_page": 6,
+    "total": 12,
+    "total_pages": 2,
+    "data": [
+        {
+            "id": 7,
+            "email": "michael.lawson@reqres.in",
+            "first_name": "Michael",
+            "last_name": "Lawson",
+            "avatar": "https://reqres.in/img/faces/7-image.jpg"
+        },
+        {
+            "id": 8,
+            "email": "lindsay.ferguson@reqres.in",
+            "first_name": "Lindsay",
+            "last_name": "Ferguson",
+            "avatar": "https://reqres.in/img/faces/8-image.jpg"
+        },
+        {
+            "id": 9,
+            "email": "tobias.funke@reqres.in",
+            "first_name": "Tobias",
+            "last_name": "Funke",
+            "avatar": "https://reqres.in/img/faces/9-image.jpg"
+        },
+        {
+            "id": 10,
+            "email": "byron.fields@reqres.in",
+            "first_name": "Byron",
+            "last_name": "Fields",
+            "avatar": "https://reqres.in/img/faces/10-image.jpg"
+        },
+        {
+            "id": 11,
+            "email": "george.edwards@reqres.in",
+            "first_name": "George",
+            "last_name": "Edwards",
+            "avatar": "https://reqres.in/img/faces/11-image.jpg"
+        },
+        {
+            "id": 12,
+            "email": "rachel.howell@reqres.in",
+            "first_name": "Rachel",
+            "last_name": "Howell",
+            "avatar": "https://reqres.in/img/faces/12-image.jpg"
+        }
+    ],
+    "support": {
+        "url": "https://reqres.in/go/mcp",
+        "text": "Give your AI agent a real backend with no signup: persistent data and API keys in one call. Add the ReqRes MCP server."
+    },
+    "_meta": {
+        "powered_by": "ReqRes",
+        "docs_url": "https://reqres.in/docs",
+        "upgrade_url": "https://app.reqres.in/upgrade",
+        "example_url": "https://reqres.in/docs#example-app",
+        "variant": "key_v1",
+        "message": "You are on the shared demo (no personal key), which has a low daily limit. A free account gives you your own key with 250 requests a day, plus request logs and your own collections.",
+        "cta": {
+            "label": "Get a free key",
+            "url": "https://app.reqres.in/?utm_source=reqres_api&utm_medium=json&utm_campaign=demo_meta_key"
+        },
+        "context": "keyless_success"
+    }
+}
+Date: Fri, 25 Dec 2026 19:15:11 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+access-control-allow-origin: *
+access-control-expose-headers: Retry-After,X-Request-ID,Link,X-Total-Count,RateLimit-Limit,RateLimit-Remaining,RateLimit-Reset,RateLimit-Policy,X-RateLimit-Limit,X-RateLimit-Remaining,X-RateLimit-Reset
+Cache-Control: public, max-age=30
+cdn-cache-control: no-store
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: cross-origin
+etag: W/"641-2MTokccWzJg113ZsDik6e858AA8"
+link: <https://reqres.in/openapi.json>; rel="service-desc", <https://reqres.in/docs>; rel="service-doc"
+link: <https://reqres.in/api/users?page=1>; rel="first", <https://reqres.in/api/users?page=1>; rel="prev", <https://reqres.in/api/users?page=2>; rel="last"
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+origin-agent-cluster: ?1
+ratelimit-limit: 20
+ratelimit-policy: 20;w=60
+ratelimit-remaining: 19
+ratelimit-reset: 60
+referrer-policy: strict-origin-when-cross-origin
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=WW8uJ9q4WUIIXEs4QJIOhsWNv%2FvDjsaqJCwUjs0X5jE%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1798226111"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=WW8uJ9q4WUIIXEs4QJIOhsWNv%2FvDjsaqJCwUjs0X5jE%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1798226111"
+Server: cloudflare
+strict-transport-security: max-age=31536000; includeSubDomains
+via: 2.0 heroku-router
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: DENY
+x-permitted-cross-domain-policies: none
+x-powered-by: ReqRes.in - Deploy backends in 30 seconds
+x-ratelimit-limit: 40
+x-ratelimit-remaining: 6
+x-ratelimit-reset: 1798243200
+x-reqres-docs: https://reqres.in
+x-reqres-limit-warning: approaching
+x-reqres-message: This API is powered by ReqRes. Deploy your own backend in 30 seconds!
+x-reqres-templates: https://app.reqres.in/templates
+x-reqres-tip: Add real user auth to your app with magic codes - reqres.in/docs
+x-reqres-upgrade: https://app.reqres.in/upgrade
+x-request-id: b98b3fc2-fcf0-6547-9355-ca925b95bfee
+x-robots-tag: noindex, nofollow
+x-total-count: 12
+x-upgrade-url: https://app.reqres.in/upgrade?source=approaching_limit
+x-xss-protection: 0
+cf-cache-status: BYPASS
+Content-Encoding: gzip
+CF-RAY: a6fa2c49dfad2476-MAA
+]]></system-out>
+    <system-err><![CDATA[Dec 26, 2026 12:45:09 AM io.restassured.internal.http.client.HttpClientProviders lambda$static$0
+INFO: REST Assured uses the HTTP client from io.rest-assured:http-client-apache5 (Apache HttpClient 5.6.5), found on the classpath. To pin a client, use httpClientConfig().client(..) or the system property restassured.http.client.
+Dec 26, 2026 12:45:11 AM io.restassured.internal.path.PathProviders lambda$static$0
+INFO: REST Assured uses GPath (io.rest-assured:json-path-gpath) for JSON paths, although io.rest-assured:json-path-jayway is also on the classpath. To use Jayway, set jsonConfig().pathEngine(JAYWAY) globally or on a specification.
+]]></system-err>
+  </testcase>
+  <testcase name="CreateUser" classname="HTTPMethodsTest" time="0.768">
+    <system-out><![CDATA[ ---- Create Users ----
+HTTP/1.1 201 Created
+Date: Fri, 25 Dec 2026 19:15:13 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 979
+Connection: keep-alive
+access-control-allow-origin: *
+access-control-expose-headers: Retry-After,X-Request-ID,Link,X-Total-Count,RateLimit-Limit,RateLimit-Remaining,RateLimit-Reset,RateLimit-Policy,X-RateLimit-Limit,X-RateLimit-Remaining,X-RateLimit-Reset
+Cache-Control: no-store
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: cross-origin
+etag: W/"3d3-7qrh6miR2a346DqOWQy2I9nk9as"
+link: <https://reqres.in/openapi.json>; rel="service-desc", <https://reqres.in/docs>; rel="service-doc"
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+origin-agent-cluster: ?1
+ratelimit-limit: 20
+ratelimit-policy: 20;w=60
+ratelimit-remaining: 19
+ratelimit-reset: 60
+referrer-policy: strict-origin-when-cross-origin
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=SvovBoENiYyKGjaZrsZZz1iCtxpT0tZXeIIXU%2BSJWIQ%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1798226113"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=SvovBoENiYyKGjaZrsZZz1iCtxpT0tZXeIIXU%2BSJWIQ%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1798226113"
+Server: cloudflare
+strict-transport-security: max-age=31536000; includeSubDomains
+via: 2.0 heroku-router
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: DENY
+x-permitted-cross-domain-policies: none
+x-powered-by: ReqRes.in - Deploy backends in 30 seconds
+x-ratelimit-limit: 40
+x-ratelimit-remaining: 5
+x-ratelimit-reset: 1798243200
+x-reqres-docs: https://reqres.in
+x-reqres-limit-warning: approaching
+x-reqres-message: This API is powered by ReqRes. Deploy your own backend in 30 seconds!
+x-reqres-templates: https://app.reqres.in/templates
+x-reqres-tip: Need more than /api/users? Build custom collections - app.reqres.in/dashboard
+x-reqres-upgrade: https://app.reqres.in/upgrade
+x-request-id: 58f70b45-81e6-2006-e3ac-4ffb6bb5e524
+x-robots-tag: noindex, nofollow
+x-upgrade-url: https://app.reqres.in/upgrade?source=approaching_limit
+x-xss-protection: 0
+cf-cache-status: DYNAMIC
+CF-RAY: a6fa2c55fbb67e90-MAA
+
+{
+    "name": "Hema",
+    "job": "QA Lead",
+    "id": "574",
+    "createdAt": "2026-12-25T19:15:13.457Z",
+    "support": {
+        "url": "https://reqres.in/go/mcp",
+        "text": "Give your AI agent a real backend with no signup: persistent data and API keys in one call. Add the ReqRes MCP server."
+    },
+    "_meta": {
+        "powered_by": "ReqRes",
+        "docs_url": "https://reqres.in/docs",
+        "upgrade_url": "https://app.reqres.in/upgrade",
+        "example_url": "https://reqres.in/docs#example-app",
+        "variant": "key_v1",
+        "message": "You are on the shared demo (no personal key), which has a low daily limit. A free account gives you your own key with 250 requests a day, plus request logs and your own collections.",
+        "cta": {
+            "label": "Get a free key",
+            "url": "https://app.reqres.in/?utm_source=reqres_api&utm_medium=json&utm_campaign=demo_meta_key"
+        },
+        "context": "keyless_success",
+        "persisted": false,
+        "persistence": "Demo endpoints echo writes without saving them. For data that persists, create a free project with POST https://reqres.in/api/projects/sandbox (no signup)."
+    }
+}
+]]></system-out>
+  </testcase>
+  <testcase name="UpdateUser" classname="HTTPMethodsTest" time="0.744">
+    <system-out><![CDATA[ ---- Update Users ----
+HTTP/1.1 200 OK
+Date: Fri, 25 Dec 2026 19:15:14 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+access-control-allow-origin: *
+access-control-expose-headers: Retry-After,X-Request-ID,Link,X-Total-Count,RateLimit-Limit,RateLimit-Remaining,RateLimit-Reset,RateLimit-Policy,X-RateLimit-Limit,X-RateLimit-Remaining,X-RateLimit-Reset
+Cache-Control: no-store
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: cross-origin
+etag: W/"3c4-JHi50Cw0cafaEMU+3huHb+6Ykjk"
+link: <https://reqres.in/openapi.json>; rel="service-desc", <https://reqres.in/docs>; rel="service-doc"
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+origin-agent-cluster: ?1
+ratelimit-limit: 20
+ratelimit-policy: 20;w=60
+ratelimit-remaining: 19
+ratelimit-reset: 60
+referrer-policy: strict-origin-when-cross-origin
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=EgIbds0TVUCSKGZraAPUhKV8zyZ1gHaWyNAMXfDh8c8%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1798226114"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=EgIbds0TVUCSKGZraAPUhKV8zyZ1gHaWyNAMXfDh8c8%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1798226114"
+Server: cloudflare
+strict-transport-security: max-age=31536000; includeSubDomains
+via: 2.0 heroku-router
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: DENY
+x-permitted-cross-domain-policies: none
+x-powered-by: ReqRes.in - Deploy backends in 30 seconds
+x-ratelimit-limit: 40
+x-ratelimit-remaining: 4
+x-ratelimit-reset: 1798243200
+x-reqres-docs: https://reqres.in
+x-reqres-limit-warning: approaching
+x-reqres-message: This API is powered by ReqRes. Deploy your own backend in 30 seconds!
+x-reqres-templates: https://app.reqres.in/templates
+x-reqres-tip: Create your own backend with persistent data - app.reqres.in/dashboard
+x-reqres-upgrade: https://app.reqres.in/upgrade
+x-request-id: 6ffa4776-a0d2-db25-ad31-dd71714798df
+x-robots-tag: noindex, nofollow
+x-upgrade-url: https://app.reqres.in/upgrade?source=approaching_limit
+x-xss-protection: 0
+cf-cache-status: DYNAMIC
+Content-Encoding: gzip
+CF-RAY: a6fa2c5ab849637b-MAA
+
+{
+    "name": "Hema",
+    "job": "Support Engineer",
+    "updatedAt": "2026-12-25T19:15:14.220Z",
+    "support": {
+        "url": "https://reqres.in/go/playbook",
+        "text": "Become a better CTO. A playbook of painful stories and practical advice from a two-time startup CTO."
+    },
+    "_meta": {
+        "powered_by": "ReqRes",
+        "docs_url": "https://reqres.in/docs",
+        "upgrade_url": "https://app.reqres.in/upgrade",
+        "example_url": "https://reqres.in/docs#example-app",
+        "variant": "key_v1",
+        "message": "You are on the shared demo (no personal key), which has a low daily limit. A free account gives you your own key with 250 requests a day, plus request logs and your own collections.",
+        "cta": {
+            "label": "Get a free key",
+            "url": "https://app.reqres.in/?utm_source=reqres_api&utm_medium=json&utm_campaign=demo_meta_key"
+        },
+        "context": "keyless_success",
+        "persisted": false,
+        "persistence": "Demo endpoints echo writes without saving them. For data that persists, create a free project with POST https://reqres.in/api/projects/sandbox (no signup)."
+    }
+}
+]]></system-out>
+  </testcase>
+  <testcase name="DeleteUser" classname="HTTPMethodsTest" time="0.271">
+    <system-out><![CDATA[ ---- Delete Users ----
+HTTP/1.1 204 No Content
+Date: Fri, 25 Dec 2026 19:15:14 GMT
+Connection: keep-alive
+access-control-allow-origin: *
+access-control-expose-headers: Retry-After,X-Request-ID,Link,X-Total-Count,RateLimit-Limit,RateLimit-Remaining,RateLimit-Reset,RateLimit-Policy,X-RateLimit-Limit,X-RateLimit-Remaining,X-RateLimit-Reset
+Cache-Control: no-store
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: cross-origin
+etag: W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"
+link: <https://reqres.in/openapi.json>; rel="service-desc", <https://reqres.in/docs>; rel="service-doc"
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+origin-agent-cluster: ?1
+ratelimit-limit: 20
+ratelimit-policy: 20;w=60
+ratelimit-remaining: 18
+ratelimit-reset: 59
+referrer-policy: strict-origin-when-cross-origin
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=EgIbds0TVUCSKGZraAPUhKV8zyZ1gHaWyNAMXfDh8c8%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1798226114"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=EgIbds0TVUCSKGZraAPUhKV8zyZ1gHaWyNAMXfDh8c8%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1798226114"
+Server: cloudflare
+strict-transport-security: max-age=31536000; includeSubDomains
+via: 2.0 heroku-router
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: DENY
+x-permitted-cross-domain-policies: none
+x-powered-by: ReqRes.in - Deploy backends in 30 seconds
+x-ratelimit-limit: 40
+x-ratelimit-remaining: 3
+x-ratelimit-reset: 1798243200
+x-reqres-docs: https://reqres.in
+x-reqres-limit-warning: approaching
+x-reqres-message: This API is powered by ReqRes. Deploy your own backend in 30 seconds!
+x-reqres-templates: https://app.reqres.in/templates
+x-reqres-tip: Create your own backend with persistent data - app.reqres.in/dashboard
+x-reqres-upgrade: https://app.reqres.in/upgrade
+x-request-id: 72f4ee09-f27e-3a12-a0c3-a4026a78513e
+x-robots-tag: noindex, nofollow
+x-upgrade-url: https://app.reqres.in/upgrade?source=approaching_limit
+x-xss-protection: 0
+cf-cache-status: DYNAMIC
+CF-RAY: a6fa2c5f3a4e7f1f-MAA
+]]></system-out>
+  </testcase>
+</testsuite>
