@@ -45,8 +45,16 @@ given().
  
 // bearer token authentication
 
+/*void GHbearerTokenAuth(){
+    given()
+    .auth().oauth2("ghp_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX")
+    .when().get("github repo link").
+    then()
+    .statusCode(200);
+}
+
 // API Key Authentication
-/*@Test
+@Test
 void apiKeyAuth(){
     given()
     .queryParam("city", "Kolkata")
