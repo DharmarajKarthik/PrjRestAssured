@@ -12,7 +12,7 @@ import org.testng.annotations.Test;
 
 import io.restassured.path.json.JsonPath;
 
-public class JSONRespParsing {
+public class ComplexJSONRespParsing {
 
     static JSONObject GetJsonObj() {
         File file = new File("src\\test\\resources\\complex.json");
@@ -116,7 +116,7 @@ public static void UserDetailsValidation(){
 
     public static void main(String[] args) {
      
-        JSONRespParsing.UserDetailsValidation();
-        JSONRespParsing.testPreferencesAndMetadataValidation();
+        ComplexJSONRespParsing.UserDetailsValidation();
+        ComplexJSONRespParsing.testPreferencesAndMetadataValidation();
     }
 }
