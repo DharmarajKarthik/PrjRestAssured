@@ -89,7 +89,7 @@
         <version>3.3.0</version>
         <configuration>
           <suiteXmlFiles>
-            <suiteXmlFile>testng.xml</suiteXmlFile>
+            <suiteXmlFile>src/test/java/ChainingAPIs/testng.xml</suiteXmlFile>
           </suiteXmlFiles>
         </configuration>
       </plugin>
