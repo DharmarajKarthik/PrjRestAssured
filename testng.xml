@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="All TestNG Tests" verbose="1">
+    <test name="All Test Classes">
+        <classes>
+            <class name="Authentications"/>
+            <class name="Cookies"/>
+            <class name="FileUploadDownload"/>
+            <class name="Headers"/>
+            <class name="HTTPMethodsTest"/>
+            <class name="PostReqBodyExamples"/>
+            <class name="JSONParsing.JSONArrayParsing"/>
+            <class name="JSONParsing.JSONObjectParsing"/>
+            <class name="JSONParsing.JSONRespParsing"/>
+        </classes>
+    </test>
+</suite>

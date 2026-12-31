@@ -1,4 +1,4 @@
-
+package JSONParsing;
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.FileReader;
@@ -12,7 +12,7 @@ import org.testng.annotations.Test;
 
 import io.restassured.path.json.JsonPath;
 
-public class ComplexJSONRespParsing {
+public class JSONRespParsing {
 
     static JSONObject GetJsonObj() {
         File file = new File("src\\test\\resources\\complex.json");
@@ -116,7 +116,7 @@ public static void UserDetailsValidation(){
 
     public static void main(String[] args) {
      
-        ComplexJSONRespParsing.UserDetailsValidation();
-        ComplexJSONRespParsing.testPreferencesAndMetadataValidation();
+        JSONRespParsing.UserDetailsValidation();
+        JSONRespParsing.testPreferencesAndMetadataValidation();
     }
 }

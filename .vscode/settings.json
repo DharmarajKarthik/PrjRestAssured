@@ -1,5 +1,16 @@
 {
     "xml.downloadExternalResources.enabled": true,
     "java.configuration.updateBuildConfiguration": "automatic",
+    "java.test.defaultConfig": "TestNG",
+    "java.test.config": [
+        {
+            "name": "TestNG",
+            "workingDirectory": "${workspaceFolder}",
+            "testKind": "testng",
+            "classPaths": [
+                "$Auto"
+            ]
+        }
+    ],
     "editor.fontFamily": "Fira Code"
 }
