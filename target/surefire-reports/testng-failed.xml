@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Chaining APIs]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Chaining Test(failed)" verbose="0">
+    <classes>
+      <class name="ChainingAPIs.CreateUser">
+        <methods>
+          <include name="createUser"/>
+        </methods>
+      </class> <!-- ChainingAPIs.CreateUser -->
+      <class name="ChainingAPIs.UpdateUser">
+        <methods>
+          <include name="updateUser"/>
+        </methods>
+      </class> <!-- ChainingAPIs.UpdateUser -->
+      <class name="ChainingAPIs.DeleteUser">
+        <methods>
+          <include name="deleteUser" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- ChainingAPIs.DeleteUser -->
+      <class name="ChainingAPIs.Getuser">
+        <methods>
+          <include name="getUser"/>
+        </methods>
+      </class> <!-- ChainingAPIs.Getuser -->
+    </classes>
+  </test> <!-- Chaining Test(failed) -->
+</suite> <!-- Failed suite [Chaining APIs] -->

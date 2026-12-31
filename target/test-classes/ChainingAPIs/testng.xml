@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Chaining APIs" >
+    <test name="Chaining Test">
+        <classes>
+            <class name="ChainingAPIs.CreateUser"/>
+            <class name="ChainingAPIs.Getuser"/>
+            <class name="ChainingAPIs.UpdateUser"/>
+            <class name="ChainingAPIs.DeleteUser"/>
+        </classes>
+    </test>
+</suite>
