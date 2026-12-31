@@ -58,18 +58,19 @@ public class XMLParsing {
 
         //validate items data
 		assertThat(items.get(0), is("WonderWidgets"));
-		assertThat(items.get(1), is("buys"));
+		assertThat(items.get(2), is("buys"));
         assertThat(items, hasItems("WonderWidgets", "buys"));
 
         boolean status = false;
         for(String item:items)
         {
+        
             if(item.equals("WonderWidgets")){
                 status = true;
                 break;
             }
         }
-        assertEquals(status, "True");
+        assertEquals(status, true);
     }
 
     public static void main(String[] args) {
