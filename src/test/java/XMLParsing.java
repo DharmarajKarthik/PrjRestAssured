@@ -1,12 +1,15 @@
-import static io.restassured.RestAssured.given;
+import java.util.List;
+
 import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.equalTo;
 import static org.hamcrest.Matchers.hasItems;
 import static org.hamcrest.Matchers.is;
-
+import static org.testng.Assert.assertEquals;
 import org.testng.annotations.Test;
 
+import static io.restassured.RestAssured.given;
 import io.restassured.path.xml.XmlPath;
+import io.restassured.response.Response;
 
 public class XMLParsing {
      @Test (priority=1)
