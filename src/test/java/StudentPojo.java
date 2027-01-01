@@ -1,10 +1,23 @@
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
+
+@JsonIgnoreProperties(ignoreUnknown = true)
 public class StudentPojo {
 	
 	String name;
 	String location;
 	String phone;
 	String courses[];
-	
+
+	public StudentPojo(){}
+
+
+	public StudentPojo(String name, String location, String phone, String[] courses) {
+		this.name = name;
+		this.location = location;
+		this.phone= phone;
+		this.courses= courses;
+	}
+
 	public String getName() {
 		return name;
 	}
@@ -30,6 +43,17 @@ public class StudentPojo {
 	public void setCourses(String[] courses) {
 		this.courses = courses;
 	}
-	
-	
+
+	@Override
+	public String toString(){
+
+		StringBuilder sb = new StringBuilder();
+		sb.append(name).append(" ").append(location).append(" ").append(phone).append(" ");
+		for(String course:courses){
+			if(sb!=null && sb.length()>=1){
+				sb.append(course).append("  ");
+			}
+		}
+		return sb.toString();
+	}
 }
